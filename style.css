@@ -1,0 +1,40 @@
+body { line-height: 1.6; color: #333; margin: 0; padding: 0; } 
+
+input[type="text"], 
+input[type="email"], 
+input[type="number"] { 
+    padding: 6px 10px; 
+    font-size: 18px; 
+    width: 400px;
+     box-sizing: border-box; 
+    } 
+
+textarea { 
+    width: 560px; 
+    height: 150px; 
+    padding: 10px; 
+    box-sizing: border-box; 
+    vertical-align: top; 
+} 
+
+table { 
+    border: 3px solid #333; 
+} 
+
+th, td { 
+    border: 3px solid #333; 
+    padding: 10px; 
+} 
+
+th { 
+    background-color: white; 
+    width: 150px; 
+} 
+
+.submit-box { 
+    margin-bottom: 10px; 
+} 
+
+footer {
+     padding-top: 20px; 
+    }
