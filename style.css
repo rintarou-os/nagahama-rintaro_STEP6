@@ -1,4 +1,52 @@
-body { line-height: 1.6; color: #333; margin: 0; padding: 0; } 
+body { 
+    line-height: 1.6; 
+    color: #333; 
+    margin: 0; 
+    padding: 0; 
+    background-color: bisque;
+} 
+
+header{
+    background-color: pink;
+    text-align: center;
+    padding: 20px;
+    font-size: 24px;
+}
+
+.container{
+    display: flex;
+    min-height: 560px;
+}
+
+aside{
+    width: 300px;
+    background-color: aquamarine;
+    padding: 20px;
+    font-size: 20px;
+
+    display: flex;
+    justify-content: center;
+}
+
+aside ul{
+    padding: 5px;
+    align-content: center;
+}
+
+main{
+    flex: 1;
+    padding: 70px 5px 5px 30px;
+    margin-top: 70px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+form{
+flex: 1;
+display: flex;
+flex-direction: column;
+}
 
 input[type="text"], 
 input[type="email"], 
@@ -19,11 +67,13 @@ textarea {
 
 table { 
     border: 3px solid #333; 
+    margin: 0 auto;
+    font-size: 22px;
 } 
 
 th, td { 
     border: 3px solid #333; 
-    padding: 10px; 
+    padding: 5px; 
 } 
 
 th { 
@@ -35,6 +85,25 @@ th {
     margin-bottom: 10px; 
 } 
 
+.button-box{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin-top: auto;
+    margin-right: 10px;
+    margin-bottom: 0;
+    gap: 5px;
+    text-align: right;
+    }
+
+    button,
+    input[type="submit"]{
+        font-size: 18px;
+        padding: 6px 12px;
+    }
+
 footer {
      padding-top: 20px; 
+     height: 150px;
+    background-color: #ddd;
     }

@@ -39,7 +39,7 @@
             </tr>
             <tr>
                 <th>年齢</th>
-                <td><input type="number" id="age" name="age"></td>
+                <td><input type="number" id="age" name="age" size="40"></td>
             </tr>
             <tr>
                 <th>お問い合わせ内容</th>
