@@ -60,32 +60,10 @@
 
     <footer>
         <p>横のボタンを押すとfooterの背景色が変わります。</p>
-        <button type="button" onclick="changeFooterColor()">押してみてね！</button>
+        <button type="button" class="color-button">押してみてね！</button>
     </footer>
 
-    <script>
-        
-        const button = document.querySelector("button");
-        const footer = document.querySelector("footer");
-
-        const colors = ["blue", "red", "yellow", "gray"];
-
-        let index = 0;
-
-        button.addEventListener("click", function() {
-
-            footer.style.backgroundColor = colors[index];
-
-            index++;
-
-            if (index >= colors.length) {
-                index = 0;
-    }
-
-});
-
-
-    </script>
 <script src="style.js"></script>
+
 </body>
 </html>

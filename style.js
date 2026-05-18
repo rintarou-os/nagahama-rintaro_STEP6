@@ -34,5 +34,22 @@ if (!result) {
 }
 
 }
+const button = document.querySelector("button");
+        const footer = document.querySelector("footer");
 
+        const colors = ["blue", "red", "yellow", "gray"];
+
+        let index = 0;
+
+        button.addEventListener("click", function() {
+
+            footer.style.backgroundColor = colors[index];
+
+            index++;
+
+            if (index >= colors.length) {
+                index = 0;
+    }
+
+});
 });
